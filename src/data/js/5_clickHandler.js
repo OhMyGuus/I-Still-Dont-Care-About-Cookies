@@ -688,21 +688,44 @@ function getSelector(host) {
     case "myprivacy.dpgmedia.nl":
     case "myprivacy.dpgmedia.be":
     case "myprivacy.autoweek.nl": {
-      const root = _id("pg-host-shadow-root").shadowRoot;
-
-      const configureButton = _sl("#pg-configure-btn", root);
-      if (configureButton) {
-        configureButton.click();
+      const gate = Array.prototype.find.call(
+        document.querySelectorAll("body > div"),
+        (el) => el.shadowRoot
+      );
+      if (!gate) {
+        // Firefox can block the gate's own script right after the redirect, reload once
+        if (
+          performance.now() > 5000 &&
+          !sessionStorage.getItem("isdcac-dpg-reload")
+        ) {
+          sessionStorage.setItem("isdcac-dpg-reload", "1");
+          location.reload();
+        }
+        return "";
       }
+      sessionStorage.removeItem("isdcac-dpg-reload");
+      const root = gate.shadowRoot;
 
       const socialMediaToggle = _sl(
         "#purpose-row-SOCIAL_MEDIA #toggle input[type='checkbox']",
         root
       );
-      if (!socialMediaToggle) return "";
+      if (socialMediaToggle && !socialMediaToggle.checked) {
+        socialMediaToggle.checked = true;
+        socialMediaToggle.dispatchEvent(new Event("change", { bubbles: true }));
+      }
 
-      socialMediaToggle.checked = true;
-      return _sl("#pg-save-preferences-btn", root);
+      // The gate drops untrusted clicks inside its shadow root, so click outside it
+      const button = _sl("#pg-configure-btn, #pg-save-preferences-btn", root);
+      if (button && !button.classList.contains(classname)) {
+        button.classList.add(classname);
+        const parent = button.parentNode;
+        const next = button.nextSibling;
+        document.body.appendChild(button);
+        button.click();
+        parent.insertBefore(button, next);
+      }
+      return "";
     }
     case "money.pl":
     case "open.fm":
