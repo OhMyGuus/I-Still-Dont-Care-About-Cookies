@@ -3068,7 +3068,9 @@ const rules = {
   "ratebeer.com": { j: "5" },
   "danstonchat.com": { s: ".cls-cookie{display:none !important}" },
   "mrmen.com": { s: "#mrmen-cookies{display:none !important}" },
-  "meridionews.it": { s: ".leaderboard{display:none !important}" },
+  "meridionews.it": {
+    s: "#cl-consent{display:none!important}html,body,html:has(#cl-consent),body:has(#cl-consent){overflow:auto!important;height:auto!important}",
+  },
   "raritysoft.com": { s: ".bootstrap-growl{display:none !important}" },
   "inqnable.es": { s: "#kgc-consent{display:none !important}" },
   "intersurgical.de": { s: "#ccPopup{display:none !important}" },
