@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "gtaweb.eu": {
+    s: ':is(.cookies-info-alert,.fc-consent-root,body:has(.cookies-info-alert) .ui-widget-overlay.ui-front){display:none!important}body[class*="no-overflow"]{overflow:auto!important;height:auto!important}',
+  },
 
   // end of const rules
 };
