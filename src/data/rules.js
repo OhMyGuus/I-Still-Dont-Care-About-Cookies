@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "gutscheinplaza.de": {
+    s: "[data-consent-target=panel]{display:none!important}",
+  },
 
   // end of const rules
 };
