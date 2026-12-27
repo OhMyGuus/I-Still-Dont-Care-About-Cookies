@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "cstechnoelectric.com": {
+    s: "[id^=shopui-cookie-] { display: none !important; }",
+  },
 
   // end of const rules
 };
