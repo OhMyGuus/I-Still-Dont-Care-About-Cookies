@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "luigi.com.gr": {
+    s: ":is(#myModalnotSuit,#cookies-popup,.cookies_alert_popup) { display: none !important; } html, body { overflow: auto !important; position: static !important; height: auto !important; }",
+  },
 
   // end of const rules
 };
