@@ -20590,6 +20590,7 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "shop.mozarteum.at": { s: ".ts-298:has(.ts-300){display:none!important}" },
 
   // end of const rules
 };
