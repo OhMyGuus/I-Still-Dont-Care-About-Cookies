@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "lidentitenumerique.laposte.fr": {
+    s: "#privacy-overlay,#tc-privacy-wrapper{display:none!important}html,body{overflow:auto!important;}",
+  },
 
   // end of const rules
 };
