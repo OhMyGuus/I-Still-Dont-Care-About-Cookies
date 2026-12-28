@@ -13383,7 +13383,9 @@ const rules = {
   },
   "toppy.nl": { j: "5" },
   "armedangels.com": { j: "5" },
-  "finom.co": { j: "5" },
+  "finom.co": {
+    s: ".spread-switcher,#usercentrics-cmp-ui,#uc-cross-domain-consent-sharing-bridge{display:none!important}body{overflow:auto!important;position:static!important;height:auto!important;margin-right:0!important}",
+  },
   "allegro.pl": {
     s: "#opbox-gdpr-consents-modal, #dialog-content, .allegro-gdpr-consents-plugin__actions-container { display: none !important; }",
     c: 85,
