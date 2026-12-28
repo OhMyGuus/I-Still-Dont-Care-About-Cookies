@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "eu.hayesbicycle.com": {
+    s: "#shopify-pc__banner { display: none !important; }",
+  },
 
   // end of const rules
 };
