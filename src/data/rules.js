@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "salzburghighlights.at": {
+    s: "dialog.tscModal, .tscModalMask { display: none !important; } html, body, body.tscModalRoot { overflow: auto !important; }",
+  },
 
   // end of const rules
 };
