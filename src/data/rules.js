@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "grandangle.fr": {
+    s: '[data-ui-layer="consent"],[data-ui-layer="consent-backdrop"]{display:none!important}html{overflow:visible!important}',
+  },
 
   // end of const rules
 };
