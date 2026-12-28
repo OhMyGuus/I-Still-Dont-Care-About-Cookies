@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "pickmypostcode.com": {
+    s: "[data-v-92577483]{display:none!important} html,body{overflow:auto!important}",
+  },
 
   // end of const rules
 };
