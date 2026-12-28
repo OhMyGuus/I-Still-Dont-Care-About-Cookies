@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "buchheimmuseum.de": {
+    s: "#bm-cc,.bm-scrim{display:none!important}body{overflow:auto!important;overflow-y:auto!important}html{overflow:visible!important}",
+  },
 
   // end of const rules
 };
