@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "muenchen-ausstellungen.de": {
+    s: ".ccm-root { display: none !important; } html,body,html.ccm-blocked,body.ccm-blocked { overflow: auto !important; height: auto !important; }",
+  },
 
   // end of const rules
 };
