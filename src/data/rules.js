@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "netze-odr.kundenzentrumonline.de": {
+    s: "ngb-modal-backdrop, ngb-modal-window { display: none !important; } body.modal-open { overflow: auto !important; }",
+  },
 
   // end of const rules
 };
