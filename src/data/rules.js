@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "jobs-am-bau.at": {
+    s: 'dialog:is([data-test="cookie-consent"],[aria-labelledby="cookie-consent-title"]) { display: none !important; } dialog:is([data-test="cookie-consent"],[aria-labelledby="cookie-consent-title"])::backdrop { display: none !important; } html,body { overflow: auto !important; height: auto !important; }',
+  },
 
   // end of const rules
 };
