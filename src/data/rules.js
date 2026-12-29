@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "fargosmods.wiki.gg": {
+    s: '[class*="a__sc-np32r2-0"]{display:none!important}html,body{overflow:auto!important;padding-right:0!important}',
+  },
 
   // end of const rules
 };
