@@ -20590,6 +20590,9 @@ const rules = {
   "smartial.net": {
     s: ".pcb { display: none !important; } html, body { overflow: auto !important; }",
   },
+  "bekerfinale2027.shop.ticketpoint.nl": {
+    s: '[id^="tarteaucitron"]{display:none!important}html,body{overflow:auto!important}',
+  },
 
   // end of const rules
 };
